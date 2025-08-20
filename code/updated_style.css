@@ -1,0 +1,987 @@
+/* 基础样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif !important;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    line-height: 1.6;
+}
+
+/* 导航栏样式 */
+header {
+    z-index: 1000;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: transparent;
+    padding: 10px 0;
+    transition: background-color 0.3s;
+}
+
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    color: white;
+    padding: 0 20px;
+}
+
+.name h1 {
+    font-family: 'Leckerli One', sans-serif;
+    font-size: 1.5rem;
+    color: #695aa6;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0;
+}
+
+.name h1:hover {
+    transform: scale(1.05);
+    color: #543d8d;
+}
+
+.menu ul {
+    display: flex;
+    font-size: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li {
+    margin: 0 20px;
+    font-family: 'Patrick Hand', cursive;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.menu ul li a:hover {
+    color: #695aa6;
+    transform: scale(1.05);
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+    transition: 0.4s;
+}
+
+/* 导航栏滚动效果 */
+.header-scrolled {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-scrolled .name h1,
+.header-scrolled .menu ul li a {
+    color: #695aa6;
+}
+
+.header-scrolled .name h1:hover,
+.header-scrolled .menu ul li a:hover {
+    color: #543d8d;
+}
+
+.header-scrolled .menu-toggle .bar {
+    background-color: #695aa6;
+}
+
+/* 主页区域 */
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.over {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to top, #fff 0%, rgba(105, 90, 166, 0.35) 99%, rgba(105, 90, 166, 0.5) 100%);
+}
+
+.hero-container {
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    color: white;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-container .up {
+    font-size: 50px;
+    color: #212529;
+    font-family: 'Leckerli One', sans-serif;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.hero-container h1 {
+    font-size: 50px;
+    color: #212529;
+    font-family: 'Permanent Marker', cursive;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: normal;
+}
+
+.hero-container h1 .auto-type {
+    color: #695aa6;
+}
+
+.hero-container .down {
+    font-size: 50px;
+    color: #212529;
+    font-family: 'Leckerli One', sans-serif;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.hero-container .botton {
+    margin-top: 24px;
+    display: flex;
+    gap: 15px;
+}
+
+.hero-container .botton a {
+    text-decoration: none;
+    color: #695aa6;
+    transition: transform 0.3s ease;
+}
+
+.hero-container .botton a:hover {
+    transform: scale(1.1);
+}
+
+.hero-container .botton img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) saturate(100%) invert(38%) sepia(19%) saturate(1654%) hue-rotate(230deg) brightness(92%) contrast(85%);
+}
+
+/* 关于我区域 */
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 80px 40px;
+    background-color: #fff;
+}
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    gap: 100px;
+}
+
+.imgeffect {
+    flex: 1;
+    max-width: 300px;
+}
+
+.imgeffect img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.text {
+    flex: 2;
+    max-width: 650px;
+}
+
+.text h2,
+.text p {
+    margin: 0;
+    padding: 0;
+}
+
+.text .p1 {
+    font-size: 1.2rem;
+    color: #695aa6;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.text .p2 {
+    font-family: 'Patrick Hand', cursive;
+    margin-bottom: 16px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.text h2 {
+    font-family: 'Leckerli One', sans-serif;
+    margin-bottom: 16px;
+    text-align: left !important;
+    font-size: 24px;
+    color: black;
+    position: relative;
+}
+
+.text h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: #695aa6;
+    border-radius: 2px;
+}
+
+.text button {
+    background: #695aa6;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.text button:hover {
+    background: #564a8a;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(105, 90, 166, 0.3);
+}
+
+/* 技能区域 */
+.Skills {
+    display: block;
+    width: 100%;
+    background-color: #f9f9f9;
+    padding: 80px 0;
+}
+
+.Skills .container {
+    width: 80%;
+    max-width: 1200px;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.Skills .container .heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.Skills .container .heading h1 {
+    font-size: 24px;
+    font-family: 'Leckerli One', sans-serif;
+    font-weight: 600;
+    color: black;
+    margin: 0;
+    position: relative;
+}
+
+.Skills .container .heading h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: #695aa6;
+    border-radius: 2px;
+}
+
+.Skills .container .mainSkill {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 0;
+}
+
+.Skills .container .mainSkill .front,
+.Skills .container .mainSkill .back,
+.Skills .container .mainSkill .datasci,
+.Skills .container .mainSkill .tools {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.Skills .container .mainSkill .front:hover,
+.Skills .container .mainSkill .back:hover,
+.Skills .container .mainSkill .datasci:hover,
+.Skills .container .mainSkill .tools:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.Skills .container .mainSkill .front h2,
+.Skills .container .mainSkill .back h2,
+.Skills .container .mainSkill .datasci h2,
+.Skills .container .mainSkill .tools h2 {
+    margin: 0 0 20px 0;
+    font-size: 20px;
+    font-family: 'Patrick Hand', cursive;
+    font-weight: 600;
+    color: black;
+    text-align: center;
+}
+
+.Skills .container .mainSkill .box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    flex: 1;
+    align-content: start;
+}
+
+.Skills .container .mainSkill .front .frontSkill,
+.Skills .container .mainSkill .back .backSkill,
+.Skills .container .mainSkill .datasci .datasciSkill,
+.Skills .container .mainSkill .tools .toolsSkill {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.Skills .container .mainSkill .front .frontSkill:hover,
+.Skills .container .mainSkill .back .backSkill:hover,
+.Skills .container .mainSkill .datasci .datasciSkill:hover,
+.Skills .container .mainSkill .tools .toolsSkill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    background: #fff;
+}
+
+.Skills .container .mainSkill .box img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.Skills .container .mainSkill .box span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* 经验区域 */
+.expirience {
+    margin: 0;
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.expirience h1 {
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Leckerli One', sans-serif;
+    font-weight: 600;
+    margin: 0 0 50px 0;
+    color: black;
+    position: relative;
+}
+
+.expirience h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: #695aa6;
+    border-radius: 2px;
+}
+
+.container-ex {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.container-ex:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    margin-left: -1px;
+    width: 2px;
+    height: 100%;
+    background: #CCD1D9;
+    z-index: 1;
+}
+
+.timeline-block {
+    width: calc(50% + 8px);
+    display: flex;
+    justify-content: space-between;
+    clear: both;
+    margin-bottom: 30px;
+}
+
+.timeline-block-right {
+    float: right;
+}
+
+.timeline-block-left {
+    float: left;
+    direction: rtl;
+}
+
+.marker {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid #F5F7FA;
+    background: #695aa6;
+    margin-top: 10px;
+    z-index: 9999;
+}
+
+.timeline-content {
+    width: 95%;
+    padding: 0 15px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.timeline-block-left .timeline-content {
+    direction: ltr;
+    text-align: right;
+}
+
+.timeline-content h3 {
+    margin: 5px 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #695aa6;
+    font-family: 'Patrick Hand', cursive;
+}
+
+.timeline-content span {
+    font-size: 15px;
+    color: #a4a4a4;
+    font-weight: 500;
+}
+
+.timeline-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    word-spacing: 1px;
+    color: #888;
+    margin-top: 10px;
+}
+
+/* 项目区域 */
+.project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: auto;
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.project .main {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.project .main h1 {
+    margin: 0;
+    font-family: 'Leckerli One', sans-serif;
+    font-size: 24px;
+    position: relative;
+    display: inline-block;
+    color: black;
+}
+
+.project .main h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: #695aa6;
+    border-radius: 2px;
+}
+
+.project .container {
+    width: 80%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover .project-img {
+    transform: scale(1.05);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+    font-family: 'Patrick Hand', cursive;
+}
+
+.project-info p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.project-links {
+    display: flex;
+    gap: 15px;
+}
+
+.project-links a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #695aa6;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #695aa6;
+}
+
+.project-links a:hover {
+    background-color: #695aa6;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.project-links a img {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s ease;
+}
+
+/* 联系区域 */
+.contact {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.contact-container {
+    display: flex;
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.contact-info {
+    flex: 1;
+    padding: 50px 40px;
+    background: linear-gradient(135deg, #695aa6 0%, #564a8a 100%);
+    color: white;
+}
+
+.contact-info h2 {
+    font-family: 'Leckerli One', sans-serif;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-links a img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+    filter: brightness(0) invert(1);
+}
+
+.social-links a:hover img {
+    transform: scale(1.2);
+}
+
+.contact-form {
+    flex: 2;
+    padding: 50px 40px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #695aa6;
+    box-shadow: 0 0 10px rgba(105, 90, 166, 0.2);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form button {
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #695aa6 0%, #564a8a 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(105, 90, 166, 0.3);
+}
+
+.contact-form button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    /* 导航栏 */
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        background-color: white;
+        border: 1px solid #695aa6;
+        border-radius: 8px;
+        padding: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .menu.active {
+        display: flex;
+    }
+    
+    .menu ul {
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .menu ul li {
+        margin: 10px 0;
+    }
+    
+    .menu ul li a {
+        color: #695aa6;
+    }
+    
+    .menu-toggle {
+        display: flex;
+    }
+    
+    /* 主页 */
+    .hero {
+        height: 80vh;
+        background-attachment: scroll;
+    }
+    
+    .hero-container .up,
+    .hero-container h1,
+    .hero-container .down {
+        font-size: 35px;
+    }
+    
+    .hero-container .botton img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    /* 关于我 */
+    .about {
+        padding: 60px 20px;
+    }
+    
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .imgeffect {
+        order: -1;
+        max-width: 250px;
+    }
+    
+    .text {
+        text-align: center;
+    }
+    
+    .text h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    /* 技能 */
+    .Skills .container {
+        width: 90%;
+    }
+    
+    .Skills .container .mainSkill {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    /* 经验 */
+    .container-ex:before {
+        left: 8px;
+        width: 2px;
+    }
+    
+    .timeline-block {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .timeline-block-right,
+    .timeline-block-left {
+        float: none;
+        direction: ltr;
+    }
+    
+    .timeline-content {
+        text-align: left;
+    }
+    
+    /* 项目 */
+    .project .container {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+    
+    /* 联系 */
+    .contact-container {
+        flex-direction: column;
+        width: 90%;
+    }
+    
+    .contact-info,
+    .contact-form {
+        padding: 40px 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* 主页 */
+    .hero-container .up,
+    .hero-container h1,
+    .hero-container .down {
+        font-size: 28px;
+    }
+    
+    .hero-container .botton img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    /* 关于我 */
+    .about {
+        padding: 40px 15px;
+    }
+    
+    .text .p1,
+    .text .p2 {
+        font-size: 14px;
+    }
+    
+    .text h2 {
+        font-size: 20px;
+    }
+    
+    /* 技能 */
+    .Skills .container .mainSkill .box {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    /* 项目 */
+    .project .container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    /* 联系 */
+    .contact-info,
+    .contact-form {
+        padding: 30px 20px;
+    }
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #695aa6;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #564a8a;
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fadeInUp {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* 文字选中效果 */
+::selection {
+    background-color: #695aa6;
+    color: white;
+}
+
+::-moz-selection {
+    background-color: #695aa6;
+    color: white;
+}
